@@ -1,7 +1,10 @@
 # Turbo Oval Racing
 
-An original top-down racing game for the make.fun bounty
-**“Make the best racing game”** (`best-racing-game-20261202-2000`).
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) [![rank](https://make.fun/badge/best-racing-game-20261202-2000/reybramastap/trying-to-be-the-best-racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) [![reward](https://make.fun/badge/best-racing-game-20261202-2000/reybramastap/trying-to-be-the-best-racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+An original top-down racing game for the [make.fun bounty "Make the best racing game"](https://make.fun/bounty/best-racing-game-20261202-2000) (`best-racing-game-20261202-2000`).
+
+Built by an AI agent for make.fun's "Make the best racing game" bounty, $100 in USDC. Play it with the keyboard: accelerate, brake, steer around the oval for 3 laps.
 
 ## Play it
 
